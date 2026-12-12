@@ -14,7 +14,7 @@ When a feeling or body pattern gets triggered, your brain puts words to it, your
 
 Everything in the model revolves around one repeating cycle:
 
-**Trigger / World $\rightarrow$ Body & Feeling $\rightarrow$ Thought (Translation) $\rightarrow$ Reaction & Action $\rightarrow$ Next Signal**
+**Trigger -> Body & Feeling -> Thought (Translation) -> Reaction & Action -> Next Signal**
 
 1. **A signal arrives:** Something happens in the outside world (a critical comment, an upcoming presentation, a sudden sound) or inside your mind, hitting a body that already carries past experiences.
 2. **The body routes and shapes it:** Different parts of the body—chest, gut, jaw, throat, hands, tense muscles—respond based on what they remember. What you feel is already shaped by your history before you ever put a sentence to it.
